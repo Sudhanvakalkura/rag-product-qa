@@ -1,0 +1,24 @@
+
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+.envrc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# model weights
+*.pt
+*.bin
+*.ckpt
+weights/
+models/
+
+# FAISS index binaries
+*.index

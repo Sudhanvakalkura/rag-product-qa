@@ -1,0 +1,5 @@
+sentence_transformers
+faiss-cpu
+langchain
+transformers
+torch
