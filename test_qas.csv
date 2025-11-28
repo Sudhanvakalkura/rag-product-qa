@@ -1,0 +1,20 @@
+question,answer
+What is the sample rate of the EX-1280C?,48 kHz
+How many analog input channels does the EX-1280C have?,12
+How many analog output channels does the EX-1280C have?,8
+What is the audio latency (analog in to analog out) of the EX-1280C without AEC?,1.05 ms
+What is the length of the AEC tail in milliseconds?,50 ms
+Which software version is required for PC configuration?,ControlSpace Designer software version 5.0 or later
+What is the Dynamic Range of the analog signal path?, > 115 dB
+What are the dimensions of the EX-1280C?,44 mm x 483 mm x 282 mm (1.7 x 19 x 11.1)
+"Can I connect my PC to the EX-1280C for soft-codec conferencing, and if so, what type of USB connector is used?",Micro-B USB
+"If I need to support 6 wired microphones and 3 line-level audio sources, will the available Analog Input Channels be sufficient?",Yes. EX-1280C has 12 analog inputs (you need 9)
+"What is the IP rating of the DM8SE loudspeaker, and what does it indicate?",IP55 (suitable for outdoor use; protects against dust and water jets)
+What is the Net Weight of a single DM8SE loudspeaker?,10.3 kg
+What material is the speaker's grille made from?,"Perforated aluminum, powder-coated finish"
+What is the maximum 70V transformer tap setting in Watts?,80 W
+What is the size of the low-frequency woofer in both inches and millimeters?,8 in (203 mm)
+What is the peak power handling of the DM8SE?,600 W
+"If an installer bypasses the transformer, what is the Nominal Impedance of the speaker?",8 ohms
+What is the recommended high-pass protection for the DM8SE?,48 Hz with recommended 24-dB/octave filter
+What is the long-term continuous power handling of the DM8SE?,150 W
